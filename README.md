@@ -7,6 +7,10 @@ YandexMusicCSV сохраняет список треков из Яндекс М
 
 **Графический интерфейс и экспорт проверены на Windows. Перенос в Spotify проверен только с аккаунтом Spotify Premium.**
 
+## Скачать программу
+
+**[Скачать YandexMusicCSV.zip](https://github.com/VolffS/YandexMusicCSV/releases/latest/download/YandexMusicCSV.zip)** — два файла программы и лицензия MIT. Для запуска нужен Python 3. Скриншоты и служебные файлы в архив не входят.
+
 ## Способы запуска
 
 - **С графическим интерфейсом** скачайте `MusicTransfer.pyw` и `exporter.py` в одну папку.
@@ -15,7 +19,7 @@ YandexMusicCSV сохраняет список треков из Яндекс М
 ### Запуск с графическим интерфейсом
 
 1. Установите [Python 3](https://www.python.org/downloads/) с Tkinter. Рекомендуется Python 3.12 или новее. В Windows оставьте включённым компонент Tcl/Tk. В Debian и Ubuntu при необходимости установите пакет `python3-tk`.
-2. На GitHub выберите **Code → Download ZIP** и распакуйте архив. Оставьте `MusicTransfer.pyw` и `exporter.py` в одной папке. Устанавливать пакеты через pip не нужно.
+2. Скачайте [архив программы](https://github.com/VolffS/YandexMusicCSV/releases/latest/download/YandexMusicCSV.zip) и распакуйте архив. Оставьте `MusicTransfer.pyw` и `exporter.py` в одной папке. Устанавливать пакеты через pip не нужно.
 3. В Windows дважды щёлкните по `MusicTransfer.pyw` или выполните в папке проекта команду `py MusicTransfer.pyw`. В Linux и macOS используйте `python3 MusicTransfer.pyw`.
 
 Интерфейс доступен на русском и английском языках.
